@@ -7,7 +7,8 @@ use Illuminate\Database\Eloquent\Model;
 class PurchaseInvoiceLine extends Model
 {
     protected $fillable = [
-        'purchase_invoice_id', 'item_id', 'item_class_id', 'item_name', 'qty', 'unit', 'price', 'total',
+        'purchase_invoice_id', 'item_id', 'item_class_id', 'item_name',
+        'qty', 'unit', 'price', 'total', 'lot_code', // <= tambahkan lot_code
     ];
 
     public function invoice()
